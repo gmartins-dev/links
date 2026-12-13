@@ -507,6 +507,8 @@ Envie suas sugestões de links a serem adicionados na lista através de pull req
 
 [Trello](https://trello.com/)
 
+[Record to Notes](https://recordtonotes.com/) - Transcreva áudio e vídeo em notas diretamente no navegador (grátis, sem cadastro)
+
 
 
 <br>
