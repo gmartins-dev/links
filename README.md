@@ -650,6 +650,8 @@ Envie suas sugestões de links a serem adicionados na lista através de pull req
 
 [DevDocs - Coletânea de documentações](https://devdocs.io/)
 
+[Freela Clara - calculadora de preço, orçamento, recibo e contrato em PDF para freelancers (grátis; Pro opcional)](https://freela-clara.deed.page/)
+
 
 <br>
 <p align="right"><sub><a href="#top">back to top</a></sub></p> 
