@@ -236,6 +236,8 @@ Envie suas sugestões de links a serem adicionados na lista através de pull req
 
 [Tiny Helpers](https://tiny-helpers.dev/)
 
+[Awesome Free AI](https://awesome-free-ai.yanstd.dev/) — Catálogo aberto verificado diariamente com APIs de IA gratuitas, agentes de código, geradores de mídia e GPUs grátis (com limites e fontes oficiais).
+
 
 <br>
 <p align="right"><sub><a href="#top">back to top</a></sub></p> 
